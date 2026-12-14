@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Explicitly mark binary assets and Windows batch files
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.bat text eol=crlf
